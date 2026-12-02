@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: easydict
-  version: "1.14"
+  version: "1.15"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/easydict/easydict-${{ version }}.tar.gz
-  sha256: 0624565381af060cd878fffda4c42164f5de723797f1e998a0a866277abadcb6
+  sha256: 4f13e66dbcb95fbef0f09db04ac7ef30234843f9693f456a60b5b36b7fecf307
 
 build:
   number: 0
